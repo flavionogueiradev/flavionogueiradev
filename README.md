@@ -1,16 +1,14 @@
-## Hi there 👋
+### Flávio Nogueira
 
-<!--
-**flavionogueiradev/flavionogueiradev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Sistemas de Informação na UNIPAM.  
+Usando este perfil para registrar minha evolução em algoritmos, desenvolvimento web, banco de dados e orientação a objetos.
 
-Here are some ideas to get you started:
+**Foco atual**
+- Lógica de programação e Algoritmos em C
+- HTML, CSS e JavaScript
+- SQL (SQLite) e modelagem relacional
+- Fundamentos de Java e POO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Links**
+- [Beecrowd](https://judge.beecrowd.com/pt/profile/1301651)
+- `flavionogueira.dev@gmail.com`
